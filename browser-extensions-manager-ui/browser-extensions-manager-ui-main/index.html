@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extensions Dashboard</title>
+    <!-- Linked separated styles document -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Header Controls -->
+    <div class="top-bar">
+        <div class="brand">
+            <span class="brand-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v12"></path><path d="M6 12h12"></path></svg>
+            </span>
+            Extensions
+        </div>
+        <button class="theme-toggle">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+    </div>
+
+    <!-- Filter System Header -->
+    <div class="filter-section">
+        <h2>Extensions List</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Active</button>
+            <button class="filter-btn">Inactive</button>
+        </div>
+    </div>
+
+    <!-- Active Extensions Dashboard Cards System -->
+    <div class="extensions-grid">
+        
+        <!-- DevLens Block -->
+        <div class="card">
+            <div class="card-top">
+                <div class="icon-box bg-devlens">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="12" cy="12" r="3"></circle></svg>
+                </div>
+                <div class="card-info">
+                    <h3>DevLens</h3>
+                    <p>Quickly inspect page layouts and visualize element boundaries.</p>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- StyleSpy Block -->
+        <div class="card">
+            <div class="card-top">
+                <div class="icon-box bg-stylespy">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+                </div>
+                <div class="card-info">
+                    <h3>StyleSpy</h3>
+                    <p>Instantly analyze and copy CSS from any webpage element.</p>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- SpeedBoost Block -->
+        <div class="card">
+            <div class="card-top">
+                <div class="icon-box bg-speedboost">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                </div>
+                <div class="card-info">
+                    <h3>SpeedBoost</h3>
+                    <p>Optimizes browser resource usage to accelerate page loading.</p>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- JSONWizard Block -->
+        <div class="card">
+            <div class="card-top">
+                <div class="icon-box bg-jsonwizard">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                </div>
+                <div class="card-info">
+                    <h3>JSONWizard</h3>
+                    <p>Formats, validates, and prettifies JSON responses in-browser.</p>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- TabMaster Pro Block -->
+        <div class="card">
+            <div class="card-top">
+                <div class="icon-box bg-tabmaster">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                </div>
+                <div class="card-info">
+                    <h3>TabMaster Pro</h3>
+                    <p>Organizes browser tabs into groups and sessions.</p>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- ViewportBuddy Block -->
+        <div class="card">
+            <div class="card-top">
+                <div class="icon-box bg-viewport">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                </div>
+                <div class="card-info">
+                    <h3>ViewportBuddy</h3>
+                    <p>Simulates various screen resolutions directly within the browser.</p>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Markup Notes Block -->
+        <div class="card">
+            <div class="card-top">
+                <div class="icon-box bg-markup">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                </div>
+                <div class="card-info">
+                    <h3>Markup Notes</h3>
+                    <p>Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- GridGuides Block -->
+        <div class="card">
+            <div class="card-top">
+                <div class="icon-box bg-gridguides">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                </div>
+                <div class="card-info">
+                    <h3>GridGuides</h3>
+                    <p>Overlay customizable grids and alignment guides on any webpage.</p>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Palette Picker Block -->
+        <div class="card">
+            <div class="card-top">
+                <div class="icon-box bg-palette">
+        </div>
+      </body>
+      </html>
+      
+    

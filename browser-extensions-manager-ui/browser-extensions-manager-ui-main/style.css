@@ -1,0 +1,268 @@
+:root {
+    --bg-color: #0b111e;
+    --card-bg: #141c2f;
+    --text-main: #ffffff;
+    --text-muted: #94a3b8;
+    --accent-orange: #ef4444;
+    --accent-toggle-on: #ef4444;
+    --accent-toggle-off: #475569;
+    --border-color: #1e293b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* Top Header Bar Layout */
+.top-bar {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.brand-icon {
+    color: var(--accent-orange);
+    display: flex;
+    align-items: center;
+}
+
+.theme-toggle {
+    background: none;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+/* Dashboard Filter controls */
+.filter-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.filter-section h2 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.filter-buttons {
+    display: flex;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 4px;
+    border-radius: 20px;
+    gap: 4px;
+}
+
+.filter-btn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    padding: 6px 16px;
+    border-radius: 16px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.filter-btn.active {
+    background-color: var(--accent-orange);
+    color: var(--text-main);
+}
+
+/* Three Column Card Responsive Grid */
+.extensions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+/* Individual Card Blocks */
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 200px;
+}
+
+.card-top {
+    display: flex;
+    gap: 16px;
+}
+
+.icon-box {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.card-info h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.card-info p {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.4;
+}
+
+/* Inner Footer controls */
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.remove-btn {
+    background: none;
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    padding: 6px 14px;
+    border-radius: 16px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.remove-btn:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Checkbox Toggle Form Components */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 36px;
+    height: 20px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--accent-toggle-off);
+    transition: .2s;
+    border-radius: 20px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 14px;
+    width: 14px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .2s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: var(--accent-toggle-on);
+}
+
+input:checked + .slider:before {
+    transform: translateX(16px);
+}
+
+/* Individual Icon Branding Colors */
+.bg-devlens{ 
+    background-color: rgba(16, 185, 129, 0.15); 
+    color: #10b981; 
+}
+.bg-stylespy{ 
+    background-color: rgba(59, 130, 246, 0.15); 
+    color: #3b82f6; 
+}
+.bg-speedboost{ background-color: rgba(236, 72, 153, 0.15); 
+    color: #ec4899; 
+}
+.bg-jsonwizard{ background-color: rgba(217, 70, 239, 0.15); 
+    color: #d946ef; 
+}
+.bg-tabmaster{ 
+    background-color: rgba(139, 92, 246, 0.15); 
+    color: #8b5cf6; 
+}
+.bg-viewport{ background-color: rgba(14, 165, 233, 0.15); 
+    color: #0ea5e9; 
+}
+.bg-markup{ background-color: rgba(2, 132, 199, 0.15); 
+    color: #0284c7; 
+}
+.bg-gridguides{ background-color: rgba(99, 102, 241, 0.15); 
+    color: #6366f1; 
+}
+.bg-palette{ background-color: rgba(20, 184, 166, 0.15); 
+    color: #14b8a6; 
+}
+.bg-linkchecker{ background-color: rgba(245, 158, 11, 0.15); 
+    color: #f59e0b; 
+}
+.bg-dom{ background-color: rgba(13, 148, 136, 0.15); 
+    color: #0d9488; 
+}
+.bg-console{ background-color: rgba(34, 197, 94, 0.15); 
+    color: #22c55e; 
+}
